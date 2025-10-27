@@ -131,7 +131,7 @@ const contractAddress = 'ZORA_CONTRACT_ADDRESS';
 const {data, error} = useNFT(contractAddress, "2");
 ```
 
-Alternatively, the same information can be fetched using the base MediaFetchAgentfor server-side or non-react use:
+Alternatively, the same information can be fetched using the base MediaFetchAgent for server-side or non-react use:
 
 ```ts
 import {MediaFetchAgent, FetchStaticData, Networks} from "@zoralabs/nft-hooks";

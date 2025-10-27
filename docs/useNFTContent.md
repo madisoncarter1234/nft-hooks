@@ -24,7 +24,7 @@ type MediaContentType =
 type useNFTContentType = {
   loading: boolean; // If loading from the server
   error?: string; // Error returned from network request error or timeout
-  content?: MediaContentType; // MediaConetentType shown above;
+  content?: MediaContentType; // MediaContentType shown above;
 }
 ```
 
